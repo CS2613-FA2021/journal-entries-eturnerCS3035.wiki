@@ -26,22 +26,34 @@ https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Inheritance
 
 
 Parent function
+
 `function Person(first, last, age, gender, interests) {`
+  
   `this.name = {`
-    `first,`
-    `last`
-  `};`
-  `this.age = age;`
+   
+     `first,`
+    
+     `last`
+  
+  `.};`
+  
+  `. this.age = age;`
+ 
   `this.gender = gender;`
+
   `this.interests = interests;`
+
 `};`
 
 
 Child function
+
 `function Teacher(first, last, age, gender, interests, subject) {`
+
   `Person.call(this, first, last, age, gender, interests);`
 
   `this.subject = subject;`
+
 `}`
 
 
