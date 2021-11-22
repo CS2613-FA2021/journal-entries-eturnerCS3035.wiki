@@ -8,7 +8,7 @@ https://learnxinyminutes.com/docs/racket/
 
 * The types in Racket look very similar to those in Java or Javascript (ie. `4` is an int, `"this"` is a string)
 
-* Racket doesn't use curly braces or semicolons for the start and end of functions/definitions/etc. , it uses parentheses
+* Racket doesn't use curly braces or semicolons for the start and end of functions/definitions/etc., it uses parentheses
 
 * Indentation does not matter, unlike in Python
 
