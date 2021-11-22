@@ -48,6 +48,8 @@ https://learnxinyminutes.com/docs/racket/
 ; prints 4, 6, 8 ...
 ```
 
+### The problem with Racket syntax
+
 One problem with Racket syntax is that it uses a LOT of parentheses. The amount of parentheses needed can quickly become overwhelming in a complex program, and it's easy to forget how many you need at the end of a line. On the bright side, Racket programs tend to be very concise compared to other languages like Java or Python.
 
 ## Data Structures and Libraries
